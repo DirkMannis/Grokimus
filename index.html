@@ -262,6 +262,40 @@
             color: #ffffff;
         }
 
+        .top-pointer {
+            position: relative;
+            z-index: 2;
+            margin: 24px 20px 0;
+            padding: 0.6rem 1.15rem;
+            max-width: calc(100% - 40px);
+            border: 1px solid rgba(239, 68, 68, 0.32);
+            border-radius: 999px;
+            background: rgba(0, 0, 0, 0.55);
+            color: rgba(255, 255, 255, 0.88);
+            font-size: 0.92rem;
+            line-height: 1.55;
+            text-align: center;
+        }
+
+        .top-pointer a {
+            color: #fca5a5;
+            font-weight: 600;
+            text-decoration: underline;
+            text-decoration-color: rgba(239, 68, 68, 0.7);
+            text-underline-offset: 0.2em;
+            white-space: nowrap;
+        }
+
+        .top-pointer a:hover {
+            color: #ffffff;
+        }
+
+        .top-pointer a:focus-visible {
+            outline: 2px solid #ef4444;
+            outline-offset: 3px;
+            border-radius: 3px;
+        }
+
         @media (prefers-reduced-motion: reduce) {
             .tracker-dot::after {
                 animation: none;
@@ -271,6 +305,23 @@
         }
 
         @media (max-width: 640px) {
+            .top-pointer {
+                margin-top: 18px;
+                padding: 0.65rem 1rem;
+                border-radius: 14px;
+                font-size: 0.88rem;
+                text-wrap: balance;
+            }
+
+            .top-pointer-question {
+                display: block;
+            }
+
+            .content {
+                padding-top: 48px;
+            }
+
+
             .logo {
                 font-size: 3.1rem;
                 letter-spacing: -2.5px;
@@ -285,6 +336,8 @@
 </head>
 <body>
     <div class="glow"></div>
+
+    <nav class="top-pointer" aria-label="Groktimus tracker"><span class="top-pointer-question">Looking for Groktimus?</span> The independent tracker is at <a href="https://www.groktimus.si/">groktimus.si</a></nav>
 
     <main class="content" id="main">
         <h1 class="logo">GROKIMUS</h1>
